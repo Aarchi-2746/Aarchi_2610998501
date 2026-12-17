@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tech World</title>
+
+    <style>
+
+        /* General Styling */
+        body {
+            font-family: Arial;
+            background-color: #e6f0ff;
+            margin: 0;
+            text-align: center;
+        }
+
+        /* Header */
+        header {
+            background-color: #172554;
+            color: white;
+            padding: 20px;
+        }
+
+        /* Navigation Links */
+        a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        /* Hover Pseudo-class */
+        a:hover {
+            color: yellow;
+        }
+
+        /* Active Pseudo-class */
+        button:active {
+            background-color: green;
+            transform: scale(0.9);
+        }
+
+        /* Button Styling */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Button Hover Effect */
+        button:hover {
+            background-color: purple;
+            transform: scale(1.1);
+        }
+
+        /* Image Styling */
+        img {
+            width: 300px;
+            margin: 20px;
+            transition: 0.5s;
+            animation: fadeIn 2s;
+        }
+
+        /* Image Hover Effect */
+        img:hover {
+            transform: scale(1.1);
+            opacity: 0.7;
+        }
+
+        /* Before Pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After Pseudo-element */
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Footer */
+        footer {
+            background-color: #172554;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <h1>Tech World</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <h2>Welcome to the World of Technology</h2>
+
+        <p>
+            Explore Artificial Intelligence,
+            Robotics and Modern Technology.
+        </p>
+
+        <!-- Image -->
+        <img
+        src="https://images.unsplash.com/photo-1677442136019-21780ecad995"
+        alt="Artificial Intelligence">
+
+        <br>
+
+        <!-- Button -->
+        <button>Explore More</button>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>Copyright 2026 Tech World</p>
+
+    </footer>
+
+</body>
+</html>
